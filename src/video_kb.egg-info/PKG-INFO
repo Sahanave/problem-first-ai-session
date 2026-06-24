@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: video-kb
+Version: 0.1.0
+Summary: Convert a long technical video and Maven lesson page into a structured knowledge base
+Requires-Python: >=3.11
+Requires-Dist: click>=8.1
+Requires-Dist: requests>=2.31
+Requires-Dist: beautifulsoup4>=4.12
+Requires-Dist: lxml>=5.0
+Requires-Dist: openai>=1.30
+Requires-Dist: python-dotenv>=1.0
