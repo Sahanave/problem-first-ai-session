@@ -1,0 +1,142 @@
+[
+  {
+    "section_number": 1,
+    "ticket_id": "001-introduction-to-the-capstone-demo-day",
+    "title": "Introduction to the Capstone Demo Day",
+    "start_time": "00:00:36",
+    "end_time": "00:11:42",
+    "start_seconds": 36.0,
+    "end_seconds": 702.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 2,
+    "ticket_id": "002-procurement-sentinel-ai-for-government-bid-analysis",
+    "title": "Procurement Sentinel: AI for Government Bid Analysis",
+    "start_time": "00:11:42",
+    "end_time": "00:21:00",
+    "start_seconds": 702.0,
+    "end_seconds": 1260.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 3,
+    "ticket_id": "003-lumen-an-adaptive-and-conversational-e-commerce-agent",
+    "title": "Lumen: An Adaptive and Conversational E-commerce Agent",
+    "start_time": "00:21:00",
+    "end_time": "00:30:15",
+    "start_seconds": 1260.0,
+    "end_seconds": 1815.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 4,
+    "ticket_id": "004-mosaic-ai-powered-investment-research-assistant",
+    "title": "Mosaic: AI-Powered Investment Research Assistant",
+    "start_time": "00:30:15",
+    "end_time": "00:43:32",
+    "start_seconds": 1815.0,
+    "end_seconds": 2612.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 5,
+    "ticket_id": "005-agentic-marketplace-ai-powered-negotiation-system",
+    "title": "Agentic Marketplace: AI-Powered Negotiation System",
+    "start_time": "00:43:32",
+    "end_time": "00:52:33",
+    "start_seconds": 2612.0,
+    "end_seconds": 3153.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 6,
+    "ticket_id": "006-sift-synthesizing-product-signals-with-ai",
+    "title": "Sift: Synthesizing Product Signals with AI",
+    "start_time": "00:52:33",
+    "end_time": "01:01:42",
+    "start_seconds": 3153.0,
+    "end_seconds": 3702.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 7,
+    "ticket_id": "007-wealthwire-ai-autonomous-personal-wealth-management",
+    "title": "Wealthwire AI: Autonomous Personal Wealth Management",
+    "start_time": "01:01:42",
+    "end_time": "01:10:32",
+    "start_seconds": 3702.0,
+    "end_seconds": 4232.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 8,
+    "ticket_id": "008-ai-powered-customs-clearance-for-import-businesses",
+    "title": "AI-Powered Customs Clearance for Import Businesses",
+    "start_time": "01:10:32",
+    "end_time": "01:19:42",
+    "start_seconds": 4232.0,
+    "end_seconds": 4782.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 9,
+    "ticket_id": "009-parrot-an-agentic-ai-chores-manager",
+    "title": "Parrot: An Agentic AI Chores Manager",
+    "start_time": "01:19:42",
+    "end_time": "01:27:13",
+    "start_seconds": 4782.0,
+    "end_seconds": 5233.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 10,
+    "ticket_id": "010-sensecheck-ai-powered-public-sentiment-testing",
+    "title": "SenseCheck: AI-Powered Public Sentiment Testing",
+    "start_time": "01:27:13",
+    "end_time": "01:36:32",
+    "start_seconds": 5233.0,
+    "end_seconds": 5792.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 11,
+    "ticket_id": "011-ai-actuarial-analytics-scaling-expertise-with-ai",
+    "title": "AI Actuarial Analytics: Scaling Expertise with AI",
+    "start_time": "01:36:32",
+    "end_time": "01:45:03",
+    "start_seconds": 5792.0,
+    "end_seconds": 6303.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 12,
+    "ticket_id": "012-the-fair-play-initiative-an-ai-apprentice-framework",
+    "title": "The Fair Play Initiative: An AI Apprentice Framework",
+    "start_time": "01:45:03",
+    "end_time": "01:54:04",
+    "start_seconds": 6303.0,
+    "end_seconds": 6844.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 13,
+    "ticket_id": "013-autonomous-property-investment-analyzer",
+    "title": "Autonomous Property Investment Analyzer",
+    "start_time": "01:54:04",
+    "end_time": "02:01:07",
+    "start_seconds": 6844.0,
+    "end_seconds": 7267.0,
+    "source_url": "https://maven.com/p/d13023"
+  },
+  {
+    "section_number": 14,
+    "ticket_id": "014-announcing-the-winners-and-closing-remarks",
+    "title": "Announcing the Winners and Closing Remarks",
+    "start_time": "02:01:07",
+    "end_time": "02:06:54",
+    "start_seconds": 7267.0,
+    "end_seconds": 7614.88,
+    "source_url": "https://maven.com/p/d13023"
+  }
+]

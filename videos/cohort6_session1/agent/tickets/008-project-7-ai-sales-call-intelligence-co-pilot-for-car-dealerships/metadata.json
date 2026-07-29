@@ -1,0 +1,14 @@
+{
+  "ticket_id": "008-project-7-ai-sales-call-intelligence-co-pilot-for-car-dealerships",
+  "section_number": 8,
+  "title": "Project 7: AI Sales Call Intelligence Co-Pilot for Car Dealerships",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "01:14:22",
+  "end_time": "01:24:38",
+  "start_seconds": 4462.0,
+  "end_seconds": 5078.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

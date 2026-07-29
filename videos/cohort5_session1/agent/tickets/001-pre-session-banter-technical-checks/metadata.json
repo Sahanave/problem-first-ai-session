@@ -1,0 +1,14 @@
+{
+  "ticket_id": "001-pre-session-banter-technical-checks",
+  "section_number": 1,
+  "title": "Pre-Session Banter & Technical Checks",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "00:00:29",
+  "end_time": "00:08:56",
+  "start_seconds": 29.0,
+  "end_seconds": 536.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

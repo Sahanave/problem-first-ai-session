@@ -1,0 +1,14 @@
+{
+  "ticket_id": "005-project-3-nutrios-ai-powered-nutrition-tracker",
+  "section_number": 5,
+  "title": "Project 3: NutriOS - AI-Powered Nutrition Tracker",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "00:33:01",
+  "end_time": "00:42:43",
+  "start_seconds": 1981.0,
+  "end_seconds": 2563.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

@@ -1,0 +1,14 @@
+{
+  "ticket_id": "009-second-demo-attempt-hard-pass",
+  "section_number": 9,
+  "title": "Second Demo Attempt: Hard Pass",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "01:12:28",
+  "end_time": "01:13:51",
+  "start_seconds": 4348.0,
+  "end_seconds": 4431.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

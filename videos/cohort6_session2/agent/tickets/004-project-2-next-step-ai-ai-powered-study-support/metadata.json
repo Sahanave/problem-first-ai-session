@@ -1,0 +1,14 @@
+{
+  "ticket_id": "004-project-2-next-step-ai-ai-powered-study-support",
+  "section_number": 4,
+  "title": "Project 2: Next Step AI - AI-Powered Study Support",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "00:23:34",
+  "end_time": "00:33:01",
+  "start_seconds": 1414.0,
+  "end_seconds": 1981.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

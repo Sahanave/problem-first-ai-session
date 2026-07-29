@@ -1,0 +1,14 @@
+{
+  "ticket_id": "006-project-4-hard-pass-ai-for-startup-pitch-practice",
+  "section_number": 6,
+  "title": "Project 4: Hard Pass - AI for Startup Pitch Practice",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "00:42:43",
+  "end_time": "00:52:24",
+  "start_seconds": 2563.0,
+  "end_seconds": 3144.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

@@ -1,0 +1,14 @@
+{
+  "ticket_id": "013-first-check-an-ai-powered-pediatric-symptom-triage",
+  "section_number": 13,
+  "title": "First Check: An AI-Powered Pediatric Symptom Triage",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "01:45:51",
+  "end_time": "01:53:30",
+  "start_seconds": 6351.0,
+  "end_seconds": 6810.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

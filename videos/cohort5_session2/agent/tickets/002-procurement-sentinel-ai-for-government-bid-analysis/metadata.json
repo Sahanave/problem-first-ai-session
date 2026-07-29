@@ -1,0 +1,14 @@
+{
+  "ticket_id": "002-procurement-sentinel-ai-for-government-bid-analysis",
+  "section_number": 2,
+  "title": "Procurement Sentinel: AI for Government Bid Analysis",
+  "source_url": "https://maven.com/p/d13023",
+  "source_video": "videos/cohort5_session2/GMT20260307-235128.mp4",
+  "start_time": "00:11:42",
+  "end_time": "00:21:00",
+  "start_seconds": 702.0,
+  "end_seconds": 1260.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

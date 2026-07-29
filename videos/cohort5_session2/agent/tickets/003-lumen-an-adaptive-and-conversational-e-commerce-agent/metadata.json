@@ -1,0 +1,14 @@
+{
+  "ticket_id": "003-lumen-an-adaptive-and-conversational-e-commerce-agent",
+  "section_number": 3,
+  "title": "Lumen: An Adaptive and Conversational E-commerce Agent",
+  "source_url": "https://maven.com/p/d13023",
+  "source_video": "videos/cohort5_session2/GMT20260307-235128.mp4",
+  "start_time": "00:21:00",
+  "end_time": "00:30:15",
+  "start_seconds": 1260.0,
+  "end_seconds": 1815.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

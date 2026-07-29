@@ -1,0 +1,14 @@
+{
+  "ticket_id": "004-mosaic-ai-powered-investment-research-assistant",
+  "section_number": 4,
+  "title": "Mosaic: AI-Powered Investment Research Assistant",
+  "source_url": "https://maven.com/p/d13023",
+  "source_video": "videos/cohort5_session2/GMT20260307-235128.mp4",
+  "start_time": "00:30:15",
+  "end_time": "00:43:32",
+  "start_seconds": 1815.0,
+  "end_seconds": 2612.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

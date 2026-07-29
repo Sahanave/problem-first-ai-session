@@ -1,0 +1,14 @@
+{
+  "ticket_id": "009-project-8-trend-aware-agentic-ad-campaign-planner",
+  "section_number": 9,
+  "title": "Project 8: Trend-Aware Agentic Ad Campaign Planner",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "01:24:38",
+  "end_time": "01:33:06",
+  "start_seconds": 5078.0,
+  "end_seconds": 5586.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

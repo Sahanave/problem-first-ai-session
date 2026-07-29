@@ -1,0 +1,14 @@
+{
+  "ticket_id": "003-project-1-atlas-ai-workforce-capacity-planner",
+  "section_number": 3,
+  "title": "Project 1: Atlas - AI Workforce Capacity Planner",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "00:14:39",
+  "end_time": "00:23:34",
+  "start_seconds": 879.0,
+  "end_seconds": 1414.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

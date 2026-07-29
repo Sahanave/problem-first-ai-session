@@ -1,0 +1,14 @@
+{
+  "ticket_id": "007-project-6-ai-powered-pre-trade-signal-briefing-system",
+  "section_number": 7,
+  "title": "Project 6: AI-Powered Pre-Trade Signal Briefing System",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "01:04:10",
+  "end_time": "01:14:22",
+  "start_seconds": 3850.0,
+  "end_seconds": 4462.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

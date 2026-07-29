@@ -1,0 +1,14 @@
+{
+  "ticket_id": "006-team-lynch-an-ai-agent-for-fundamental-stock-analysis",
+  "section_number": 6,
+  "title": "Team Lynch: An AI Agent for Fundamental Stock Analysis",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "00:41:43",
+  "end_time": "00:49:52",
+  "start_seconds": 2503.0,
+  "end_seconds": 2992.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

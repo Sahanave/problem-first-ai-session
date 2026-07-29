@@ -1,0 +1,14 @@
+{
+  "ticket_id": "006-sift-synthesizing-product-signals-with-ai",
+  "section_number": 6,
+  "title": "Sift: Synthesizing Product Signals with AI",
+  "source_url": "https://maven.com/p/d13023",
+  "source_video": "videos/cohort5_session2/GMT20260307-235128.mp4",
+  "start_time": "00:52:33",
+  "end_time": "01:01:42",
+  "start_seconds": 3153.0,
+  "end_seconds": 3702.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

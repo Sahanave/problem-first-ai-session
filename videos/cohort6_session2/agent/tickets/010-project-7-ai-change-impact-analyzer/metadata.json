@@ -1,0 +1,14 @@
+{
+  "ticket_id": "010-project-7-ai-change-impact-analyzer",
+  "section_number": 10,
+  "title": "Project 7: AI Change Impact Analyzer",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "01:13:51",
+  "end_time": "01:22:43",
+  "start_seconds": 4431.0,
+  "end_seconds": 4963.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

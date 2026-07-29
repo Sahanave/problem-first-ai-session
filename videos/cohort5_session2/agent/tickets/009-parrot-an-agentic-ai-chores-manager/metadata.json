@@ -1,0 +1,14 @@
+{
+  "ticket_id": "009-parrot-an-agentic-ai-chores-manager",
+  "section_number": 9,
+  "title": "Parrot: An Agentic AI Chores Manager",
+  "source_url": "https://maven.com/p/d13023",
+  "source_video": "videos/cohort5_session2/GMT20260307-235128.mp4",
+  "start_time": "01:19:42",
+  "end_time": "01:27:13",
+  "start_seconds": 4782.0,
+  "end_seconds": 5233.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

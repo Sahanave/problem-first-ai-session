@@ -1,0 +1,14 @@
+{
+  "ticket_id": "001-welcome-and-casual-conversation",
+  "section_number": 1,
+  "title": "Welcome and Casual Conversation",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "00:01:00",
+  "end_time": "00:08:04",
+  "start_seconds": 60.0,
+  "end_seconds": 484.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

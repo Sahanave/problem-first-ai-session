@@ -1,0 +1,14 @@
+{
+  "ticket_id": "005-project-4-customer-escalation-resolution-copilot",
+  "section_number": 5,
+  "title": "Project 4: Customer Escalation Resolution Copilot",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "00:44:50",
+  "end_time": "00:54:55",
+  "start_seconds": 2690.0,
+  "end_seconds": 3295.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

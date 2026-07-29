@@ -1,0 +1,14 @@
+{
+  "ticket_id": "002-project-1-self-serve-ai-powered-customer-support-for-pet-care",
+  "section_number": 2,
+  "title": "Project 1: Self-Serve AI-Powered Customer Support for Pet Care",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "00:14:06",
+  "end_time": "00:24:08",
+  "start_seconds": 846.0,
+  "end_seconds": 1448.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

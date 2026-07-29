@@ -1,0 +1,14 @@
+{
+  "ticket_id": "001-introduction-to-the-agentic-ai-applications-demo-day",
+  "section_number": 1,
+  "title": "Introduction to the Agentic AI Applications Demo Day",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "00:02:25",
+  "end_time": "00:14:06",
+  "start_seconds": 145.0,
+  "end_seconds": 846.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

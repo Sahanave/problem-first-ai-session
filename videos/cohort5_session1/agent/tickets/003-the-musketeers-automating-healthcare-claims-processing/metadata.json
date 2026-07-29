@@ -1,0 +1,14 @@
+{
+  "ticket_id": "003-the-musketeers-automating-healthcare-claims-processing",
+  "section_number": 3,
+  "title": "The Musketeers: Automating Healthcare Claims Processing",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "00:15:02",
+  "end_time": "00:24:01",
+  "start_seconds": 902.0,
+  "end_seconds": 1441.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

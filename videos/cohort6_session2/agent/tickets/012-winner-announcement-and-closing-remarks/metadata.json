@@ -1,0 +1,14 @@
+{
+  "ticket_id": "012-winner-announcement-and-closing-remarks",
+  "section_number": 12,
+  "title": "Winner Announcement and Closing Remarks",
+  "source_url": "https://maven.com/p/23a1a8/2-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session2/GMT20260530-235750.mp4",
+  "start_time": "01:33:58",
+  "end_time": "01:38:33",
+  "start_seconds": 5638.0,
+  "end_seconds": 5913.24,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

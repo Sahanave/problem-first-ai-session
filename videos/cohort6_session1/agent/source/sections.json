@@ -1,0 +1,132 @@
+[
+  {
+    "section_number": 1,
+    "ticket_id": "001-introduction-to-the-agentic-ai-applications-demo-day",
+    "title": "Introduction to the Agentic AI Applications Demo Day",
+    "start_time": "00:02:25",
+    "end_time": "00:14:06",
+    "start_seconds": 145.0,
+    "end_seconds": 846.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 2,
+    "ticket_id": "002-project-1-self-serve-ai-powered-customer-support-for-pet-care",
+    "title": "Project 1: Self-Serve AI-Powered Customer Support for Pet Care",
+    "start_time": "00:14:06",
+    "end_time": "00:24:08",
+    "start_seconds": 846.0,
+    "end_seconds": 1448.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 3,
+    "ticket_id": "003-project-2-ai-powered-credit-and-risk-analysis-automation",
+    "title": "Project 2: AI-Powered Credit and Risk Analysis Automation",
+    "start_time": "00:24:08",
+    "end_time": "00:33:22",
+    "start_seconds": 1448.0,
+    "end_seconds": 2002.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 4,
+    "ticket_id": "004-project-3-ai-procurement-intelligence-assistant-for-logistics",
+    "title": "Project 3: AI Procurement Intelligence Assistant for Logistics",
+    "start_time": "00:33:22",
+    "end_time": "00:44:50",
+    "start_seconds": 2002.0,
+    "end_seconds": 2690.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 5,
+    "ticket_id": "005-project-4-customer-escalation-resolution-copilot",
+    "title": "Project 4: Customer Escalation Resolution Copilot",
+    "start_time": "00:44:50",
+    "end_time": "00:54:55",
+    "start_seconds": 2690.0,
+    "end_seconds": 3295.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 6,
+    "ticket_id": "006-project-5-no-panic-ai-a-sports-club-management-assistant",
+    "title": "Project 5: No Panic AI - A Sports Club Management Assistant",
+    "start_time": "00:54:55",
+    "end_time": "01:04:10",
+    "start_seconds": 3295.0,
+    "end_seconds": 3850.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 7,
+    "ticket_id": "007-project-6-ai-powered-pre-trade-signal-briefing-system",
+    "title": "Project 6: AI-Powered Pre-Trade Signal Briefing System",
+    "start_time": "01:04:10",
+    "end_time": "01:14:22",
+    "start_seconds": 3850.0,
+    "end_seconds": 4462.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 8,
+    "ticket_id": "008-project-7-ai-sales-call-intelligence-co-pilot-for-car-dealerships",
+    "title": "Project 7: AI Sales Call Intelligence Co-Pilot for Car Dealerships",
+    "start_time": "01:14:22",
+    "end_time": "01:24:38",
+    "start_seconds": 4462.0,
+    "end_seconds": 5078.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 9,
+    "ticket_id": "009-project-8-trend-aware-agentic-ad-campaign-planner",
+    "title": "Project 8: Trend-Aware Agentic Ad Campaign Planner",
+    "start_time": "01:24:38",
+    "end_time": "01:33:06",
+    "start_seconds": 5078.0,
+    "end_seconds": 5586.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 10,
+    "ticket_id": "010-project-9-multi-agent-system-for-coaching-progress-reports",
+    "title": "Project 9: Multi-Agent System for Coaching Progress Reports",
+    "start_time": "01:33:06",
+    "end_time": "01:40:12",
+    "start_seconds": 5586.0,
+    "end_seconds": 6012.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 11,
+    "ticket_id": "011-project-10-autonomous-compliance-evidence-collector-for-subpoenas",
+    "title": "Project 10: Autonomous Compliance Evidence Collector for Subpoenas",
+    "start_time": "01:40:12",
+    "end_time": "01:50:31",
+    "start_seconds": 6012.0,
+    "end_seconds": 6631.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 12,
+    "ticket_id": "012-project-11-coca-empowering-personalized-education-for-each-child",
+    "title": "Project 11: COCA - Empowering Personalized Education for Each Child",
+    "start_time": "01:50:31",
+    "end_time": "02:00:14",
+    "start_seconds": 6631.0,
+    "end_seconds": 7214.0,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  },
+  {
+    "section_number": 13,
+    "ticket_id": "013-closing-remarks-cohort-feedback-and-group-photo",
+    "title": "Closing Remarks, Cohort Feedback, and Group Photo",
+    "start_time": "02:00:14",
+    "end_time": "02:06:51",
+    "start_seconds": 7214.0,
+    "end_seconds": 7611.008,
+    "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases"
+  }
+]

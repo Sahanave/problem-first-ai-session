@@ -1,0 +1,14 @@
+{
+  "ticket_id": "011-project-10-autonomous-compliance-evidence-collector-for-subpoenas",
+  "section_number": 11,
+  "title": "Project 10: Autonomous Compliance Evidence Collector for Subpoenas",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "01:40:12",
+  "end_time": "01:50:31",
+  "start_seconds": 6012.0,
+  "end_seconds": 6631.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

@@ -1,0 +1,14 @@
+{
+  "ticket_id": "010-project-9-multi-agent-system-for-coaching-progress-reports",
+  "section_number": 10,
+  "title": "Project 9: Multi-Agent System for Coaching Progress Reports",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "01:33:06",
+  "end_time": "01:40:12",
+  "start_seconds": 5586.0,
+  "end_seconds": 6012.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

@@ -1,0 +1,14 @@
+{
+  "ticket_id": "017-closing-remarks-cohort-group-photo",
+  "section_number": 17,
+  "title": "Closing Remarks & Cohort Group Photo",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "02:19:32",
+  "end_time": "02:21:44",
+  "start_seconds": 8372.0,
+  "end_seconds": 8504.192,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

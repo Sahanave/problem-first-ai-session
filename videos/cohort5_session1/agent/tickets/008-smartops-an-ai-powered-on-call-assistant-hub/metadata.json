@@ -1,0 +1,14 @@
+{
+  "ticket_id": "008-smartops-an-ai-powered-on-call-assistant-hub",
+  "section_number": 8,
+  "title": "SmartOps: An AI-Powered On-Call Assistant Hub",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "01:01:30",
+  "end_time": "01:11:51",
+  "start_seconds": 3690.0,
+  "end_seconds": 4311.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

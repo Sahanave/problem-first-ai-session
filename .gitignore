@@ -9,5 +9,8 @@ build/
 venv/
 .env
 *.wav
+*.mp4
+*.zip
+.DS_Store
 work/
 video-kb/

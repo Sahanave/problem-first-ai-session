@@ -1,0 +1,14 @@
+{
+  "ticket_id": "015-mail-pilot-an-ai-assistant-for-the-visually-impaired",
+  "section_number": 15,
+  "title": "Mail Pilot: An AI Assistant for the Visually Impaired",
+  "source_url": "https://maven.com/p/321dc3",
+  "source_video": "videos/session1/GMT20260307-165816.mp4",
+  "start_time": "02:02:54",
+  "end_time": "02:11:08",
+  "start_seconds": 7374.0,
+  "end_seconds": 7868.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

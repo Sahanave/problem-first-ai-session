@@ -1,0 +1,14 @@
+{
+  "ticket_id": "012-project-11-coca-empowering-personalized-education-for-each-child",
+  "section_number": 12,
+  "title": "Project 11: COCA - Empowering Personalized Education for Each Child",
+  "source_url": "https://maven.com/p/2b7917/1-designing-agentic-ai-systems-for-enterprise-use-cases",
+  "source_video": "videos/cohort6_session1/GMT20260530-155743.mp4",
+  "start_time": "01:50:31",
+  "end_time": "02:00:14",
+  "start_seconds": 6631.0,
+  "end_seconds": 7214.0,
+  "transcription_provider": "elevenlabs",
+  "has_speaker_diarization": true,
+  "has_word_timestamps": true
+}

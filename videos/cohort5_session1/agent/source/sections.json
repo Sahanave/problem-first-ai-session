@@ -1,0 +1,172 @@
+[
+  {
+    "section_number": 1,
+    "ticket_id": "001-pre-session-banter-technical-checks",
+    "title": "Pre-Session Banter & Technical Checks",
+    "start_time": "00:00:29",
+    "end_time": "00:08:56",
+    "start_seconds": 29.0,
+    "end_seconds": 536.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 2,
+    "ticket_id": "002-welcome-introduction-to-the-problem-first-approach",
+    "title": "Welcome & Introduction to the Problem-First Approach",
+    "start_time": "00:08:56",
+    "end_time": "00:15:02",
+    "start_seconds": 536.0,
+    "end_seconds": 902.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 3,
+    "ticket_id": "003-the-musketeers-automating-healthcare-claims-processing",
+    "title": "The Musketeers: Automating Healthcare Claims Processing",
+    "start_time": "00:15:02",
+    "end_time": "00:24:01",
+    "start_seconds": 902.0,
+    "end_seconds": 1441.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 4,
+    "ticket_id": "004-life-os-the-autonomous-household-chief-of-staff",
+    "title": "Life OS: The Autonomous Household Chief of Staff",
+    "start_time": "00:24:01",
+    "end_time": "00:32:36",
+    "start_seconds": 1441.0,
+    "end_seconds": 1956.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 5,
+    "ticket_id": "005-signalq-a-smart-ai-colleague-for-engineering-teams",
+    "title": "SignalQ: A Smart AI Colleague for Engineering Teams",
+    "start_time": "00:32:36",
+    "end_time": "00:41:43",
+    "start_seconds": 1956.0,
+    "end_seconds": 2503.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 6,
+    "ticket_id": "006-team-lynch-an-ai-agent-for-fundamental-stock-analysis",
+    "title": "Team Lynch: An AI Agent for Fundamental Stock Analysis",
+    "start_time": "00:41:43",
+    "end_time": "00:49:52",
+    "start_seconds": 2503.0,
+    "end_seconds": 2992.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 7,
+    "ticket_id": "007-ai-powered-investment-radar-for-ma-opportunities",
+    "title": "AI-Powered Investment Radar for M&A Opportunities",
+    "start_time": "00:49:52",
+    "end_time": "01:01:30",
+    "start_seconds": 2992.0,
+    "end_seconds": 3690.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 8,
+    "ticket_id": "008-smartops-an-ai-powered-on-call-assistant-hub",
+    "title": "SmartOps: An AI-Powered On-Call Assistant Hub",
+    "start_time": "01:01:30",
+    "end_time": "01:11:51",
+    "start_seconds": 3690.0,
+    "end_seconds": 4311.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 9,
+    "ticket_id": "009-brand-campaign-sentiment-system-for-personalized-marketing",
+    "title": "Brand Campaign Sentiment System for Personalized Marketing",
+    "start_time": "01:11:51",
+    "end_time": "01:19:14",
+    "start_seconds": 4311.0,
+    "end_seconds": 4754.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 10,
+    "ticket_id": "010-ai-powered-employee-access-management-system",
+    "title": "AI-Powered Employee Access Management System",
+    "start_time": "01:19:14",
+    "end_time": "01:27:34",
+    "start_seconds": 4754.0,
+    "end_seconds": 5254.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 11,
+    "ticket_id": "011-digital-twins-for-ai-native-enterprise-software",
+    "title": "Digital Twins for AI-Native Enterprise Software",
+    "start_time": "01:27:34",
+    "end_time": "01:37:09",
+    "start_seconds": 5254.0,
+    "end_seconds": 5829.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 12,
+    "ticket_id": "012-site-intelligence-agent-for-business-location-planning",
+    "title": "Site Intelligence Agent for Business Location Planning",
+    "start_time": "01:37:09",
+    "end_time": "01:45:51",
+    "start_seconds": 5829.0,
+    "end_seconds": 6351.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 13,
+    "ticket_id": "013-first-check-an-ai-powered-pediatric-symptom-triage",
+    "title": "First Check: An AI-Powered Pediatric Symptom Triage",
+    "start_time": "01:45:51",
+    "end_time": "01:53:30",
+    "start_seconds": 6351.0,
+    "end_seconds": 6810.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 14,
+    "ticket_id": "014-we-got-you-a-support-system-for-mens-mental-health",
+    "title": "We Got You: A Support System for Men's Mental Health",
+    "start_time": "01:53:30",
+    "end_time": "02:02:54",
+    "start_seconds": 6810.0,
+    "end_seconds": 7374.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 15,
+    "ticket_id": "015-mail-pilot-an-ai-assistant-for-the-visually-impaired",
+    "title": "Mail Pilot: An AI Assistant for the Visually Impaired",
+    "start_time": "02:02:54",
+    "end_time": "02:11:08",
+    "start_seconds": 7374.0,
+    "end_seconds": 7868.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 16,
+    "ticket_id": "016-ai-assisted-candidate-screening-for-tech-recruitment",
+    "title": "AI-Assisted Candidate Screening for Tech Recruitment",
+    "start_time": "02:11:08",
+    "end_time": "02:19:32",
+    "start_seconds": 7868.0,
+    "end_seconds": 8372.0,
+    "source_url": "https://maven.com/p/321dc3"
+  },
+  {
+    "section_number": 17,
+    "ticket_id": "017-closing-remarks-cohort-group-photo",
+    "title": "Closing Remarks & Cohort Group Photo",
+    "start_time": "02:19:32",
+    "end_time": "02:21:44",
+    "start_seconds": 8372.0,
+    "end_seconds": 8504.192,
+    "source_url": "https://maven.com/p/321dc3"
+  }
+]
