@@ -141,3 +141,9 @@ The recommended workflow is:
 pip install pytest
 pytest tests/ -v
 ```
+
+
+video-kb build \
+  --maven-url "https://maven.com/p/321dc3" \
+  --video-file "videos/session1/GMT20260307-165816.mp4" \
+  --output-dir "videos/session1" \

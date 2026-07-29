@@ -100,23 +100,64 @@ def _parse_time_value(raw: str) -> Optional[float]:
 
 def _parse_chapters_from_html(html: str, source_url: str) -> list[dict]:
     """
-    Fallback: scan the rendered HTML for timestamp-looking patterns adjacent to
-    heading/list elements. Returns raw list of {title, raw_time} dicts.
+    Fallback: find the chapter list in the rendered HTML.
+
+    Strategy 1: locate the smallest element that contains "In this video" text
+    and at least 3 timestamps — this is the chapter container on Maven pages.
+    Splits on timestamps to extract title/time pairs.
+
+    Strategy 2: scan small leaf elements, cap title length to reject nav blobs,
+    and deduplicate by timestamp.
     """
     soup = BeautifulSoup(html, "lxml")
-    chapters: list[dict] = []
-
-    # Pattern: lines containing a timestamp like [00:00] or 00:00 near text
     timestamp_re = re.compile(r"\b(\d{1,2}:\d{2}(?::\d{2})?)\b")
 
-    for el in soup.find_all(["li", "p", "div", "span", "h3", "h4"]):
+    # Strategy 1: target the "In this video" chapter container
+    best_text: str | None = None
+    best_len = float("inf")
+    for el in soup.find_all(True):
         text = el.get_text(" ", strip=True)
-        m = timestamp_re.search(text)
-        if m:
-            ts = m.group(1)
-            title = timestamp_re.sub("", text).strip(" :-–|[]")
+        if (
+            re.search(r"in this video", text, re.IGNORECASE)
+            and len(timestamp_re.findall(text)) >= 3
+            and len(text) < best_len
+        ):
+            best_text = text
+            best_len = len(text)
+
+    if best_text:
+        # Split on timestamps: [preamble, ts1, text1, ts2, text2, ...]
+        parts = timestamp_re.split(best_text)
+        chapters: list[dict] = []
+        i = 1
+        while i + 1 < len(parts):
+            ts = parts[i].strip()
+            raw_title = parts[i + 1]
+            # Title ends at a structural marker or next timestamp boundary
+            title = re.split(r"View all|Collapse|\n", raw_title)[0]
+            title = re.sub(r"\s+", " ", title).strip(" :-–|[]")
             if title and len(title) > 3:
                 chapters.append({"title": title, "raw_time": ts})
+            i += 2
+        if chapters:
+            return chapters
+
+    # Strategy 2: scan leaf-like elements; cap title length to reject nav blobs
+    chapters = []
+    seen_timestamps: set[str] = set()
+    for el in soup.find_all(["li", "p", "span", "h3", "h4"]):
+        text = el.get_text(" ", strip=True)
+        m = timestamp_re.search(text)
+        if not m:
+            continue
+        ts = m.group(1)
+        if ts in seen_timestamps:
+            continue
+        title = timestamp_re.sub("", text).strip(" :-–|[]")
+        title = re.sub(r"\s+", " ", title)
+        if title and 3 < len(title) < 150:
+            seen_timestamps.add(ts)
+            chapters.append({"title": title, "raw_time": ts})
 
     return chapters
 
