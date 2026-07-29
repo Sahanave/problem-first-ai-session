@@ -1,5 +1,5 @@
 ---
-name: video-kb-learn
+name: capstone-learn
 description: >
   Query a video-kb agent knowledge base to explain concepts from Demo Day /
   Maven session recordings, then run application-based quizzes grounded in the
