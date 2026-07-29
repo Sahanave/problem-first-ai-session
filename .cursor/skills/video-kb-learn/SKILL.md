@@ -10,25 +10,26 @@ description: >
 
 # Video KB Learn
 
-Two modes over a generated `agent/` knowledge base from video-kb: **explain** a
-concept with citations, then **quiz** with application scenarios tied back to
-that evidence.
+Two modes over the video-kb `agent/` corpora: **explain** a concept with
+citations, then **quiz** with application scenarios tied back to that evidence.
 
-## Default knowledge base
+## Knowledge bases (use all by default)
 
-If the user does not name a path, use:
+Search **all** of these unless the user names a specific session:
 
 ```
 videos/cohort5_session1/agent
+videos/cohort5_session2/agent
+videos/cohort6_session1/agent
+videos/cohort6_session2/agent
 ```
 
-Other corpora in this repo:
+These are text artifacts (`index.json`, `summary.md`, `transcript.md`) — read
+them freely; do not wait for a single default path. If the user scopes to one
+session, limit to that `agent/` only.
 
-- `videos/cohort5_session2/agent`
-- `videos/cohort6_session1/agent`
-- `videos/cohort6_session2/agent`
-
-All paths below are relative to the chosen `agent/` root.
+Cite hits as `<agent-path> / <ticket_id>` (e.g.
+`videos/cohort5_session1/agent` / `013-first-check-…`).
 
 ---
 
@@ -39,19 +40,21 @@ session", "look up…", "summarize the ticket about…".
 
 ### Workflow
 
-1. Read `index.json`.
-2. Search `summary.md` files for the best-matching tickets (problem statement,
-   approach, architecture, examples, metrics, failure modes, retrieval notes).
-3. Read `transcript.md` only for those tickets.
+1. Read every `index.json` under the corpora above (in parallel is fine).
+2. From titles/keywords, shortlist matching tickets across sessions; open their
+   `summary.md` files (problem statement, approach, architecture, examples,
+   metrics, failure modes, retrieval notes).
+3. Read `transcript.md` only for the best-matching tickets.
 4. Answer using only supported content. Do not invent architecture, metrics, or
    claims absent from summary/transcript.
-5. If no strong match, say so.
+5. If several sessions cover the topic, note which sessions contribute. If no
+   strong match, say so.
 
 ### Answer format
 
 - **Direct answer** — short, plain-language explanation of the concept
-- **Relevant examples** — from the session, if present
-- **Supporting references** — ticket ID + transcript timestamp(s) when possible
+- **Relevant examples** — from the session(s), if present
+- **Supporting references** — agent path + ticket ID + transcript timestamp(s)
 - **Caveats** — what was not discussed
 
 After explaining, offer: *"Want an application quiz on this concept?"*
@@ -62,17 +65,17 @@ After explaining, offer: *"Want an application quiz on this concept?"*
 
 Triggers: "quiz me", "application questions", "test me on…", or acceptance of
 the post-explain offer. Prefer tying the quiz to the concept / tickets just
-discussed; otherwise resolve the topic via Mode A first (index → summary →
-transcript), then quiz.
+discussed; otherwise resolve the topic via Mode A first (all indexes →
+summaries → transcripts), then quiz.
 
 ### Question design
 
 Generate exactly **4 questions**, all **scenario / application** based (not
 trivia recall):
 
-- Ground every question in the ticket transcript/summary evidence
+- Ground every question in ticket transcript/summary evidence (any corpus)
 - Each question should feel like a decision someone on the team might face
-- Tag each with ticket ID(s) used as source
+- Tag each with agent path + ticket ID(s) used as source
 - Mix difficulty: Easy / Medium / Hard across the set
 
 Question bank format (save before starting if writing to disk):
@@ -81,7 +84,7 @@ Question bank format (save before starting if writing to disk):
 ## Question N
 
 **Type:** Scenario
-**Ticket(s):** <ticket_id>
+**Source:** <agent-path> / <ticket_id>
 **Topics:** <comma-separated>
 **Difficulty:** Easy | Medium | Hard
 
@@ -104,7 +107,7 @@ Question bank format (save before starting if writing to disk):
    - what they got right
    - gaps, with why it matters
    - model outline
-   - cite ticket ID + timestamp(s)
+   - cite agent path + ticket ID + timestamp(s)
    - score out of 10
 3. Continue to the next question without asking permission.
 4. After question 4, give a short session summary: total score, one strength,
@@ -123,6 +126,6 @@ Question bank format (save before starting if writing to disk):
 
 Use these when demonstrating in ~2 minutes:
 
-1. Explain: *"Using `videos/cohort5_session1/agent`, what problem does First Check
+1. Explain: *"Across the Demo Day knowledge bases, what problem does First Check
    solve for pediatric triage?"*
 2. Quiz: *"Quiz me with application scenarios on that concept."*
